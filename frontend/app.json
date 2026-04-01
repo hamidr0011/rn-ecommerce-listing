@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "task-01-ecommerce-listing",
+    "slug": "task-01-ecommerce-listing",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F7FB"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
